@@ -4,7 +4,7 @@ An end-to-end Data Engineering and Business Intelligence project built on **AWS*
 
 > **Note:** All data in this project is **synthetic**, generated with the Python scripts in `scripts/`. It does not come from Disney+ and contains no real customer information.
 
-![Dashboard Preview](assets/dashboard_preview.png)
+![Dashboard Preview](assets/Disney_Dashboard.png)
 
 ---
 
